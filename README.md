@@ -2,6 +2,9 @@
 
 A personal website for a 16-week AI Engineer interview plan: daily checklists, full theory lessons with embedded videos, DSA practice with a timer and locked solution videos, spaced-repetition flashcards, a log and streaks. Dark theme, works on phone, tablet and desktop (installable as an app), in English and Hindi.
 
+**Live:** https://interview-prep-five-psi.vercel.app/en (Hindi: [/hi](https://interview-prep-five-psi.vercel.app/hi))
+**Source:** github.com/yogeshsingh2672000/interview-prep. Vercel deploys every push to `main`.
+
 ## Run it
 
 ```bash
@@ -48,9 +51,11 @@ npm run i18n:stamp                  # after updating translations, mark them cur
 
 ## Deploy (access from anywhere)
 
-1. Push this folder to a **private** GitHub repo.
-2. Import it on [vercel.com](https://vercel.com). The defaults are fine; the build command is `npm run build`.
-3. Environment variables:
+Deployed on Vercel at **https://interview-prep-five-psi.vercel.app**, from `github.com/yogeshsingh2672000/interview-prep` (branch `main`).
+
+1. Keep the GitHub repo **private**.
+2. The Vercel project uses the defaults; the build command is `npm run build`.
+3. Environment variables (Vercel → Project → Settings → Environment Variables, then redeploy):
    - `SITE_PASSWORD`: **set this.** The guides contain your private resume review. Without it, anyone with the URL can read the site.
    - `AUTH_SECRET`: any random string (salts the login cookie).
    - `KV_REST_API_URL` and `KV_REST_API_TOKEN`: added by the Upstash integration, for sync.
